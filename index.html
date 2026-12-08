@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCheck | Password Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="logo">SECURE<span>CHECK</span></div>
+        <p class="subtitle">PASSWORD STRENGTH ANALYZER</p>
+
+        <div class="shield">🛡️</div>
+
+        <h1>Check Your Password</h1>
+        <p class="description">
+            Evaluate your password and discover ways to improve it.
+        </p>
+
+        <label for="password">Enter a sample password</label>
+
+        <div class="input-box">
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                autocomplete="off"
+            >
+            <button type="button" id="togglePassword">
+                Show
+            </button>
+        </div>
+
+        <button class="analyze-btn" id="analyzeBtn">
+            Analyze Password
+        </button>
+
+        <section class="result" aria-live="polite">
+
+            <div class="result-heading">
+                <span>Password Strength</span>
+                <strong id="strengthText">Not analyzed</strong>
+            </div>
+
+            <div class="strength-bar">
+                <div id="strengthFill"></div>
+            </div>
+
+            <p id="message">
+                Enter a sample password to begin.
+            </p>
+
+        </section>
+
+        <section class="requirements">
+            <h3>Security Checklist</h3>
+
+            <ul>
+                <li id="length">At least 8 characters</li>
+                <li id="longLength">At least 12 characters</li>
+                <li id="uppercase">An uppercase letter (A-Z)</li>
+                <li id="lowercase">A lowercase letter (a-z)</li>
+                <li id="number">At least one number</li>
+                <li id="special">At least one special character</li>
+            </ul>
+        </section>
+
+        <p class="footer">
+            Educational project by Rashmi Kumari
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
